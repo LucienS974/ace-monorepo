@@ -1,0 +1,3 @@
+export LANGFUSE_HOST=http://localhost:4000
+export LANGFUSE_PUBLIC_KEY=pk-lf-04c35bce-d493-45b3-9637-b46a81799ef4
+export LANGFUSE_SECRET_KEY=sk-lf-23d3d3a0-7c4e-43c8-b709-9bdc677b076d
